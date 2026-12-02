@@ -22,3 +22,10 @@ Getting Started
 2. Download the sample.
 3. Import the sample into Android Studio.
 4. Build and run the sample.
+
+Información 
+Titulo: TipTime 
+Modulo: Programación Multimedia 
+APP: Calcular Propina 
+Descripción: Basado desde el inico de la web de  android  ejercicio de Calcular propina  
+Autor: Celia Álamo Calle
